@@ -4,12 +4,13 @@
     "description": "BrightBytes Learning Management System",
     "private": true,
     "scripts": {
-        "install-all": "cmd /c \"cd backend && npm install\" && cmd /c \"cd frontend && npm install\"",
-        "backend": "cmd /c \"cd backend && npm start\"",
-        "frontend": "cmd /c \"cd frontend && npm run dev\"",
+        "install-all": "cd backend && npm install && cd ../frontend && npm install",
+        "build": "cd frontend && npm install && npm run build",
+        "backend": "cd backend && npm start",
+        "frontend": "cd frontend && npm run dev",
         "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
-        "seed": "cmd /c \"cd backend && node seeds/courses.js\"",
-        "migrate": "cmd /c \"cd backend && node migrate.js\""
+        "seed": "cd backend && node seeds/courses.js",
+        "migrate": "cd backend && node migrate.js"
     },
     "devDependencies": {
         "concurrently": "^8.2.2"
