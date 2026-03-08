@@ -1,0 +1,138 @@
+.learnings-header {
+    padding: 48px 0 36px;
+}
+
+.learnings-header h1 {
+    font-size: 36px;
+    font-weight: 800;
+    color: var(--color-black);
+    margin-bottom: 8px;
+}
+
+.learnings-header p {
+    font-size: 16px;
+    color: var(--color-gray-500);
+}
+
+.learnings-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 24px;
+    padding-bottom: 60px;
+}
+
+.learning-card {
+    overflow: hidden;
+}
+
+.learning-thumb {
+    position: relative;
+    height: 140px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.learning-emoji {
+    font-size: 48px;
+}
+
+.completed-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: #16a34a;
+    color: #fff;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.learning-body {
+    padding: 20px;
+}
+
+.learning-category {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--color-blue);
+    margin-bottom: 6px;
+}
+
+.learning-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--color-black);
+    margin-bottom: 16px;
+    line-height: 1.4;
+}
+
+.progress-section {
+    margin-bottom: 16px;
+}
+
+.progress-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.progress-label {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--color-gray-600);
+}
+
+.progress-pct {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--color-orange);
+}
+
+.progress-detail {
+    font-size: 12px;
+    color: var(--color-gray-500);
+    margin-top: 6px;
+}
+
+.learning-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.enrolled-date {
+    font-size: 12px;
+    color: var(--color-gray-400);
+}
+
+.empty-learnings {
+    text-align: center;
+    padding: 80px 24px;
+}
+
+.empty-icon {
+    font-size: 64px;
+    margin-bottom: 16px;
+}
+
+.empty-learnings h2 {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--color-black);
+    margin-bottom: 8px;
+}
+
+.empty-learnings p {
+    color: var(--color-gray-500);
+    font-size: 16px;
+}
+
+@media (max-width: 768px) {
+    .learnings-grid {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,237 @@
+.cert-wrapper {
+    width: 100%;
+}
+
+.certificate-view {
+    width: 100%;
+    background: #fff;
+    font-family: 'Georgia', serif;
+}
+
+.cert-border {
+    border: 8px double #d4af37;
+    border-radius: 8px;
+    padding: 8px;
+    background: linear-gradient(135deg, #fffdf5 0%, #fff 100%);
+}
+
+.cert-inner {
+    border: 2px solid #c8a84b;
+    border-radius: 4px;
+    padding: 40px 50px;
+    background: linear-gradient(180deg, #fffdf5 0%, #ffffff 50%, #fffdf5 100%);
+    position: relative;
+    overflow: hidden;
+}
+
+.cert-inner::before {
+    content: 'BB';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 200px;
+    font-weight: 900;
+    color: rgba(249, 115, 22, 0.03);
+    pointer-events: none;
+    font-family: Arial, sans-serif;
+}
+
+.cert-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-bottom: 24px;
+}
+
+.cert-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 26px;
+    font-weight: 900;
+    font-family: 'Inter', Arial, sans-serif;
+    margin-bottom: 4px;
+}
+
+.cert-logo-icon {
+    width: 40px;
+    height: 40px;
+    background: #111;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 900;
+}
+
+.cert-bright {
+    color: #F97316;
+}
+
+.cert-bytes {
+    color: #3B82F6;
+}
+
+.cert-platform-name {
+    font-size: 13px;
+    color: #888;
+    font-family: Arial, sans-serif;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.cert-title-section {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.cert-subtitle {
+    font-size: 28px;
+    font-weight: 700;
+    color: #d4af37;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.cert-divider {
+    width: 120px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #d4af37, transparent);
+    margin: 0 auto 20px;
+}
+
+.cert-certifies {
+    font-size: 14px;
+    color: #666;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.cert-student-name {
+    font-size: 38px;
+    font-weight: 700;
+    color: #111;
+    font-family: 'Georgia', serif;
+    margin-bottom: 14px;
+    border-bottom: 2px solid #d4af37;
+    display: inline-block;
+    padding-bottom: 8px;
+}
+
+.cert-has-completed {
+    font-size: 14px;
+    color: #666;
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.cert-course-name {
+    font-size: 22px;
+    font-weight: 700;
+    color: #F97316;
+    font-family: 'Inter', Arial, sans-serif;
+    margin-bottom: 10px;
+}
+
+.cert-on {
+    font-size: 13px;
+    color: #888;
+}
+
+.cert-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #e8d98c;
+    padding-top: 24px;
+}
+
+.cert-date-block {
+    text-align: center;
+}
+
+.cert-date-value {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+.cert-time-value {
+    font-size: 12px;
+    color: #888;
+    margin-top: 2px;
+}
+
+.cert-date-label {
+    font-size: 11px;
+    color: #aaa;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-top: 4px;
+}
+
+.cert-seal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cert-seal-ring {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 4px solid #16a34a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle, #f0fdf4, #dcfce7);
+}
+
+.cert-seal-inner {
+    text-align: center;
+}
+
+.cert-seal-star {
+    font-size: 24px;
+    color: #16a34a;
+    line-height: 1;
+}
+
+.cert-seal-text {
+    font-size: 9px;
+    font-weight: 700;
+    color: #16a34a;
+    letter-spacing: 1.5px;
+    margin-top: 2px;
+}
+
+.cert-signature-block {
+    text-align: center;
+}
+
+.cert-signature {
+    font-size: 22px;
+    color: #333;
+    font-family: 'Georgia', cursive;
+    font-style: italic;
+    margin-bottom: 4px;
+}
+
+.cert-sig-line {
+    width: 120px;
+    height: 1px;
+    background: #aaa;
+    margin: 0 auto 4px;
+}
+
+.cert-sig-label {
+    font-size: 11px;
+    color: #aaa;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
